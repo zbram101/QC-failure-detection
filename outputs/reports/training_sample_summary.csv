@@ -1,0 +1,2 @@
+sampling_applied,rows_before,rows_after,positives_before,positives_after,negatives_before,negatives_after,target_negative_rows,selected_stratified_negatives,selected_hard_negatives,negative_to_positive_ratio_before,negative_to_positive_ratio_after,stratify_cols_used,hard_negative_fraction
+True,11793,1441,131,131,11662,1310,1310,852,458,89.02290076335878,10.0,"assay_type,recipe_type,instrument_id,_time_bin",0.35

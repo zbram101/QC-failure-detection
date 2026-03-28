@@ -1,0 +1,5 @@
+dataset,stage,rows
+metadata,raw,15000
+metadata,clean,15000
+sensor,raw,450000
+sensor,clean,450000

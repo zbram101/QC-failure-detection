@@ -1,0 +1,6 @@
+excluded_column
+run_id
+batch_id
+run_start_time
+run_end_time
+qc_fail

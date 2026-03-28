@@ -1,0 +1,16 @@
+run_id,y_true,y_prob,y_prob_uncalibrated,y_pred,model_name,assay_type,recipe_type,instrument_id,operator_id,qc_fail
+BOSCH_RUN_0212498,0,0.9303801750866152,0.9303801750866152,0,hist_gradient_boosting,line_3,recipe_5,INST_30,OP_C,0
+BOSCH_RUN_0907363,0,0.9159202183995104,0.9159202183995104,0,hist_gradient_boosting,line_unknown,recipe_unknown,INST_UNKNOWN,OP_C,0
+BOSCH_RUN_0265525,0,0.8967898355335661,0.8967898355335661,0,hist_gradient_boosting,line_unknown,recipe_unknown,INST_UNKNOWN,OP_A,0
+BOSCH_RUN_0335802,0,0.8903300322348133,0.8903300322348133,0,hist_gradient_boosting,line_3,recipe_5,INST_30,OP_C,0
+BOSCH_RUN_0509240,0,0.8824959250632729,0.8824959250632729,0,hist_gradient_boosting,line_unknown,recipe_unknown,INST_UNKNOWN,OP_B,0
+BOSCH_RUN_1210468,0,0.8793940505898262,0.8793940505898262,0,hist_gradient_boosting,line_unknown,recipe_unknown,INST_UNKNOWN,OP_B,0
+BOSCH_RUN_0570098,0,0.8754718378694781,0.8754718378694781,0,hist_gradient_boosting,line_unknown,recipe_unknown,INST_UNKNOWN,OP_A,0
+BOSCH_RUN_0876660,0,0.8713807307948883,0.8713807307948883,0,hist_gradient_boosting,line_unknown,recipe_unknown,INST_UNKNOWN,OP_C,0
+BOSCH_RUN_0738205,0,0.8700885399502302,0.8700885399502302,0,hist_gradient_boosting,line_unknown,recipe_unknown,INST_UNKNOWN,OP_A,0
+BOSCH_RUN_0569726,0,0.869303080500531,0.869303080500531,0,hist_gradient_boosting,line_unknown,recipe_unknown,INST_UNKNOWN,OP_A,0
+BOSCH_RUN_1421133,0,0.858130043872247,0.858130043872247,0,hist_gradient_boosting,line_unknown,recipe_unknown,INST_UNKNOWN,OP_A,0
+BOSCH_RUN_1131170,0,0.8575839365963364,0.8575839365963364,0,hist_gradient_boosting,line_unknown,recipe_unknown,INST_UNKNOWN,OP_C,0
+BOSCH_RUN_0986009,0,0.8476492124283074,0.8476492124283074,0,hist_gradient_boosting,line_unknown,recipe_unknown,INST_UNKNOWN,OP_C,0
+BOSCH_RUN_1049424,0,0.8472834403798781,0.8472834403798781,0,hist_gradient_boosting,line_3,recipe_5,INST_30,OP_C,0
+BOSCH_RUN_1308526,0,0.8437459982612,0.8437459982612,0,hist_gradient_boosting,line_unknown,recipe_unknown,INST_UNKNOWN,OP_B,0

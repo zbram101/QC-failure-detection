@@ -1,0 +1,6 @@
+assay_type,error_type,count
+line_3,correct,2236
+line_3,false_negative,12
+line_3,false_positive,254
+line_unknown,correct,148
+line_unknown,false_positive,299
